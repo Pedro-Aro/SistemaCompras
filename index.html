@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Sistema de Compras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🛒 Sistema de Compras</h2>
+
+    <p>Escolha o produto:</p>
+    <input type="radio" name="produto" value="1"> Camiseta (R$ 50)<br>
+    <input type="radio" name="produto" value="2"> Calça (R$ 100)<br>
+    <input type="radio" name="produto" value="3"> Tênis (R$ 200)<br>
+
+    <p>Quantidade:</p>
+    <input type="number" id="quantidade" min="1">
+
+    <button onclick="adicionar()">Adicionar ao carrinho</button>
+
+    <p>Forma de pagamento:</p>
+    <select id="pagamento" onchange="mostrarParcelas()">
+        <option value="">Selecione</option>
+        <option value="Pix">Pix</option>
+        <option value="Cartão">Cartão</option>
+        <option value="Boleto">Boleto</option>
+    </select>
+
+    <div id="areaParcelas" style="display: none;">
+        <label>Parcelas:</label>
+        <input type="number" id="parcelas" min="1">
+    </div>
+
+    <button onclick="finalizar()">Finalizar Compra</button>
+
+    <div class="carrinho">
+        <h3>🛒 Carrinho</h3>
+        <p id="lista"></p>
+        <p id="total"></p>
+    </div>
+
+    <!-- ÁREA EXCLUSIVA PARA ALERTAS -->
+    <div id="mensagens"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
