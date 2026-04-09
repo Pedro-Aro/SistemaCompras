@@ -1,4 +1,4 @@
-/* RESET BÁSICO */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,7 +6,7 @@
     font-family: 'Arial', sans-serif;
 }
 
-/* CONTAINER PRINCIPAL */
+
 body {
     background-color: #f5f5f5;
     display: flex;
@@ -24,7 +24,6 @@ body {
     width: 400px;
 }
 
-/* TÍTULOS */
 h2 {
     text-align: center;
     margin-bottom: 20px;
@@ -36,13 +35,11 @@ h3 {
     color: #444;
 }
 
-/* PARÁGRAFOS */
 p {
     margin: 10px 0 5px;
     color: #555;
 }
 
-/* INPUTS */
 input[type="number"], select {
     width: 100%;
     padding: 8px 10px;
@@ -56,7 +53,6 @@ input[type="radio"] {
     margin-right: 8px;
 }
 
-/* BOTÕES */
 button {
     background-color: #007bff;
     color: white;
@@ -74,7 +70,6 @@ button:hover {
     background-color: #0056b3;
 }
 
-/* CARRINHO */
 .carrinho {
     background-color: #f9f9f9;
     padding: 15px 20px;
@@ -87,18 +82,16 @@ button:hover {
     margin: 5px 0;
 }
 
-/* ÁREA DE PARCELAS */
 #areaParcelas {
     margin-bottom: 15px;
 }
 
-/* ALERTAS / MENSAGENS */
 #mensagens {
     margin-top: 15px;
     padding: 10px;
     border-radius: 5px;
     font-weight: bold;
-    display: none; /* continua escondido por padrão */
+    display: none;
 }
 
 #mensagens.alerta {
